@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="me.svepisode.floatdm" android:versionCode="4" android:versionName="3.0">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+ <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <application android:usesCleartextTraffic="false" android:hardwareAccelerated="true" android:label="随看弹幕" android:icon="@drawable/track" android:allowBackup="false" android:supportsRtl="true" android:theme="@style/Theme">
+  <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+   <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
+  </activity>
+  <service android:name=".SessionAccess" android:label="随看弹幕 · 夸克进度" android:exported="false" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+   <intent-filter><action android:name="android.service.notification.NotificationListenerService"/></intent-filter>
+   <meta-data android:name="android.service.notification.default_filter_types" android:value=""/>
+   <meta-data android:name="android.service.notification.disabled_filter_types" android:value="conversations|alerting|ongoing|silent"/>
+  </service>
+  <service android:name=".FloatService" android:exported="false" android:stopWithTask="true" android:foregroundServiceType="specialUse">
+   <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Scrolling viewer comments over user-selected streaming video. User starts and stops each session manually."/>
+  </service>
+ </application>
+</manifest>
