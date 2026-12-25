@@ -2,6 +2,20 @@
 
 在原播放器里看视频，让弹幕跟随播放进度。支持 Android 8.0 及以上版本。
 
+**[下载 Android 安装包 · v3.0](https://github.com/Cyprusky/suikan-danmaku/releases/download/v3.0/suikan-danmaku-3.0.apk)**　·　[查看版本说明和校验值](https://github.com/Cyprusky/suikan-danmaku/releases/tag/v3.0)
+
+![横屏播放示意图，上方显示滚动弹幕，底部为对白字幕预留空间](docs/images/playback.png)
+
+上图为横屏播放示意。下方是智能跟播首页和弹幕设置，使用虚构剧集《沿海慢车》演示。插画、片名与弹幕均为示例。
+
+<p align="center">
+  <img src="docs/images/home.png" width="38%" alt="智能跟播首页，可选择播放器、剧名和集数">
+  &nbsp;&nbsp;
+  <img src="docs/images/settings.png" width="38%" alt="弹幕设置，可调节字号、不透明度、速度、区域、密度和屏蔽词">
+</p>
+
+## 选择跟播方式
+
 | 场景 | 用法 |
 | --- | --- |
 | 播放器提供片名、集数和进度 | 智能跟播，暂停、拖动和切集时自动同步 |
